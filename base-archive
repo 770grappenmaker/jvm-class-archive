@@ -17,7 +17,7 @@ cafebabe # Magic
 
 # idx 3
 08 # Type: String
-001c # Utf8 Index (CHANGE THIS ONE)
+001c # Utf8 Index
 
 # idx 4
 0a # Type: MethodRef
