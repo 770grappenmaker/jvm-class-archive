@@ -5,10 +5,7 @@ import java.io.IOException;
 public class Restore {
     // we do the very stupid thing of, assume everything works!
     public static void main(String[] args) throws IOException {
-        String cmd = System.getProperty("sun.java.command");
-        int idx = cmd.indexOf(' ');
-        if (idx > 0) cmd = cmd.substring(0, idx);
-        DataInputStream inp = new DataInputStream(ClassLoader.getSystemResourceAsStream(cmd.replace('.', '/') + ".class"));
+        DataInputStream inp = new DataInputStream(ClassLoader.getSystemResourceAsStream("CHANGE THIS ONE"));
 
         inp.skipBytes(8);
 

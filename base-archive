@@ -1,468 +1,317 @@
 # Begin class file:
 cafebabe # Magic
 0000 # Minor version
-0032 # Major version
-0060 # Constant pool size
+002e # Major version
+0041 # Constant pool size
 
-# Begin constant pool (size 95):
+# Begin constant pool (size 64):
 
 # idx 1
 0a # Type: MethodRef
-0018 # Class Index
-0024 # NameAndType index
+000f # Class Index
+001a # NameAndType index
 
 # idx 2
-08 # Type: String
-0025 # Utf8 Index (sun.java.command)
+07 # Type: Class
+001b # Index
 
 # idx 3
-0a # Type: MethodRef
-0026 # Class Index
-0027 # NameAndType index
+08 # Type: String
+001c # Utf8 Index (CHANGE THIS ONE)
 
 # idx 4
 0a # Type: MethodRef
-0028 # Class Index
-0029 # NameAndType index
+001d # Class Index
+001e # NameAndType index
 
 # idx 5
 0a # Type: MethodRef
-0028 # Class Index
-002a # NameAndType index
+0002 # Class Index
+001f # NameAndType index
 
 # idx 6
-07 # Type: Class
-002b # Index
+0a # Type: MethodRef
+0002 # Class Index
+0020 # NameAndType index
 
 # idx 7
-07 # Type: Class
-002c # Index
+0a # Type: MethodRef
+0002 # Class Index
+0021 # NameAndType index
 
 # idx 8
 0a # Type: MethodRef
-0007 # Class Index
-0024 # NameAndType index
+0002 # Class Index
+0022 # NameAndType index
 
 # idx 9
 0a # Type: MethodRef
-0028 # Class Index
-002d # NameAndType index
+0002 # Class Index
+0023 # NameAndType index
 
 # idx 10
 0a # Type: MethodRef
-0007 # Class Index
-002e # NameAndType index
+0002 # Class Index
+0024 # NameAndType index
 
 # idx 11
-08 # Type: String
-002f # Utf8 Index (.class)
+09 # Type: FieldRef
+0025 # Class Index
+0026 # NameAndType index
 
 # idx 12
 0a # Type: MethodRef
-0007 # Class Index
-0030 # NameAndType index
+0027 # Class Index
+0028 # NameAndType index
 
 # idx 13
 0a # Type: MethodRef
-0031 # Class Index
-0032 # NameAndType index
+0002 # Class Index
+0029 # NameAndType index
 
 # idx 14
-0a # Type: MethodRef
-0006 # Class Index
-0033 # NameAndType index
+07 # Type: Class
+002a # Index
 
 # idx 15
-0a # Type: MethodRef
-0006 # Class Index
-0034 # NameAndType index
+07 # Type: Class
+002b # Index
 
 # idx 16
-0a # Type: MethodRef
-0006 # Class Index
-0035 # NameAndType index
-
-# idx 17
-0a # Type: MethodRef
-0006 # Class Index
-0036 # NameAndType index
-
-# idx 18
-0a # Type: MethodRef
-0006 # Class Index
-0037 # NameAndType index
-
-# idx 19
-0a # Type: MethodRef
-0006 # Class Index
-0038 # NameAndType index
-
-# idx 20
-09 # Type: FieldRef
-0026 # Class Index
-0039 # NameAndType index
-
-# idx 21
-0a # Type: MethodRef
-003a # Class Index
-003b # NameAndType index
-
-# idx 22
-0a # Type: MethodRef
-0006 # Class Index
-003c # NameAndType index
-
-# idx 23
-07 # Type: Class
-003d # Index
-
-# idx 24
-07 # Type: Class
-003e # Index
-
-# idx 25
 01 # Type: Utf8
 0006 # Length
 3c696e69743e # <init>
 
-# idx 26
+# idx 17
 01 # Type: Utf8
 0003 # Length
 282956 # ()V
 
-# idx 27
+# idx 18
 01 # Type: Utf8
 0004 # Length
 436f6465 # Code
 
-# idx 28
+# idx 19
 01 # Type: Utf8
 0004 # Length
 6d61696e # main
 
-# idx 29
+# idx 20
 01 # Type: Utf8
 0016 # Length
 285b4c6a6176612f6c616e672f537472696e673b2956 # ([Ljava/lang/String;)V
 
-# idx 30
+# idx 21
 01 # Type: Utf8
 000d # Length
 537461636b4d61705461626c65 # StackMapTable
 
-# idx 31
+# idx 22
 07 # Type: Class
-003f # Index
+001b # Index
 
-# idx 32
+# idx 23
 07 # Type: Class
-002b # Index
+002c # Index
 
-# idx 33
-07 # Type: Class
-0040 # Index
-
-# idx 34
+# idx 24
 01 # Type: Utf8
 000a # Length
 457863657074696f6e73 # Exceptions
 
-# idx 35
+# idx 25
 07 # Type: Class
-0041 # Index
+002d # Index
 
-# idx 36
+# idx 26
 0c # Type: NameAndType
-0019 # Class Index
-001a # NameAndType index
+0010 # Class Index
+0011 # NameAndType index
 
-# idx 37
-01 # Type: Utf8
-0010 # Length
-73756e2e6a6176612e636f6d6d616e64 # sun.java.command
-
-# idx 38
-07 # Type: Class
-0042 # Index
-
-# idx 39
-0c # Type: NameAndType
-0043 # Class Index
-0044 # NameAndType index
-
-# idx 40
-07 # Type: Class
-003f # Index
-
-# idx 41
-0c # Type: NameAndType
-0045 # Class Index
-0046 # NameAndType index
-
-# idx 42
-0c # Type: NameAndType
-0047 # Class Index
-0048 # NameAndType index
-
-# idx 43
+# idx 27
 01 # Type: Utf8
 0017 # Length
 6a6176612f696f2f44617461496e70757453747265616d # java/io/DataInputStream
 
-# idx 44
+# idx 28
 01 # Type: Utf8
-0017 # Length
-6a6176612f6c616e672f537472696e674275696c646572 # java/lang/StringBuilder
+${CLASS_FILE_LENGTH_HEX} # Length
+${CLASS_FILE_HEX}
 
-# idx 45
-0c # Type: NameAndType
-0049 # Class Index
-004a # NameAndType index
-
-# idx 46
-0c # Type: NameAndType
-004b # Class Index
-004c # NameAndType index
-
-# idx 47
-01 # Type: Utf8
-0006 # Length
-2e636c617373 # .class
-
-# idx 48
-0c # Type: NameAndType
-004d # Class Index
-004e # NameAndType index
-
-# idx 49
+# idx 29
 07 # Type: Class
-004f # Index
+002e # Index
 
-# idx 50
+# idx 30
 0c # Type: NameAndType
-0050 # Class Index
-0051 # NameAndType index
+002f # Class Index
+0030 # NameAndType index
 
-# idx 51
+# idx 31
 0c # Type: NameAndType
-0019 # Class Index
-0052 # NameAndType index
+0010 # Class Index
+0031 # NameAndType index
 
-# idx 52
+# idx 32
 0c # Type: NameAndType
-0053 # Class Index
-0046 # NameAndType index
+0032 # Class Index
+0033 # NameAndType index
 
-# idx 53
+# idx 33
 0c # Type: NameAndType
-0054 # Class Index
-0055 # NameAndType index
+0034 # Class Index
+0035 # NameAndType index
 
-# idx 54
+# idx 34
 0c # Type: NameAndType
-0056 # Class Index
-0055 # NameAndType index
+0036 # Class Index
+0035 # NameAndType index
 
-# idx 55
+# idx 35
 0c # Type: NameAndType
-0057 # Class Index
-0055 # NameAndType index
+0037 # Class Index
+0035 # NameAndType index
 
-# idx 56
+# idx 36
 0c # Type: NameAndType
-0056 # Class Index
-0058 # NameAndType index
+0036 # Class Index
+0038 # NameAndType index
 
-# idx 57
-0c # Type: NameAndType
-0059 # Class Index
-005a # NameAndType index
-
-# idx 58
+# idx 37
 07 # Type: Class
-005b # Index
+0039 # Index
 
-# idx 59
+# idx 38
 0c # Type: NameAndType
-005c # Class Index
-005d # NameAndType index
+003a # Class Index
+003b # NameAndType index
 
-# idx 60
+# idx 39
+07 # Type: Class
+003c # Index
+
+# idx 40
 0c # Type: NameAndType
-005e # Class Index
-001a # NameAndType index
+003d # Class Index
+003e # NameAndType index
 
-# idx 61
+# idx 41
+0c # Type: NameAndType
+003f # Class Index
+0011 # NameAndType index
+
+# idx 42
 01 # Type: Utf8
 ${FILE_NAME_LENGTH_HEX} # Length
 ${FILE_NAME_HEX}
 
-# idx 62
+# idx 43
 01 # Type: Utf8
 0010 # Length
 6a6176612f6c616e672f4f626a656374 # java/lang/Object
 
-# idx 63
-01 # Type: Utf8
-0010 # Length
-6a6176612f6c616e672f537472696e67 # java/lang/String
-
-# idx 64
+# idx 44
 01 # Type: Utf8
 0002 # Length
 5b42 # [B
 
-# idx 65
+# idx 45
 01 # Type: Utf8
 0013 # Length
 6a6176612f696f2f494f457863657074696f6e # java/io/IOException
 
-# idx 66
-01 # Type: Utf8
-0010 # Length
-6a6176612f6c616e672f53797374656d # java/lang/System
-
-# idx 67
-01 # Type: Utf8
-000b # Length
-67657450726f7065727479 # getProperty
-
-# idx 68
-01 # Type: Utf8
-0026 # Length
-284c6a6176612f6c616e672f537472696e673b294c6a6176612f6c616e672f537472696e673b # (Ljava/lang/String;)Ljava/lang/String;
-
-# idx 69
-01 # Type: Utf8
-0007 # Length
-696e6465784f66 # indexOf
-
-# idx 70
-01 # Type: Utf8
-0004 # Length
-28492949 # (I)I
-
-# idx 71
-01 # Type: Utf8
-0009 # Length
-737562737472696e67 # substring
-
-# idx 72
-01 # Type: Utf8
-0016 # Length
-284949294c6a6176612f6c616e672f537472696e673b # (II)Ljava/lang/String;
-
-# idx 73
-01 # Type: Utf8
-0007 # Length
-7265706c616365 # replace
-
-# idx 74
-01 # Type: Utf8
-0016 # Length
-284343294c6a6176612f6c616e672f537472696e673b # (CC)Ljava/lang/String;
-
-# idx 75
-01 # Type: Utf8
-0006 # Length
-617070656e64 # append
-
-# idx 76
-01 # Type: Utf8
-002d # Length
-284c6a6176612f6c616e672f537472696e673b294c6a6176612f6c616e672f537472696e674275696c6465723b # (Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-# idx 77
-01 # Type: Utf8
-0008 # Length
-746f537472696e67 # toString
-
-# idx 78
-01 # Type: Utf8
-0014 # Length
-28294c6a6176612f6c616e672f537472696e673b # ()Ljava/lang/String;
-
-# idx 79
+# idx 46
 01 # Type: Utf8
 0015 # Length
 6a6176612f6c616e672f436c6173734c6f61646572 # java/lang/ClassLoader
 
-# idx 80
+# idx 47
 01 # Type: Utf8
 0019 # Length
 67657453797374656d5265736f75726365417353747265616d # getSystemResourceAsStream
 
-# idx 81
+# idx 48
 01 # Type: Utf8
 0029 # Length
 284c6a6176612f6c616e672f537472696e673b294c6a6176612f696f2f496e70757453747265616d3b # (Ljava/lang/String;)Ljava/io/InputStream;
 
-# idx 82
+# idx 49
 01 # Type: Utf8
 0018 # Length
 284c6a6176612f696f2f496e70757453747265616d3b2956 # (Ljava/io/InputStream;)V
 
-# idx 83
+# idx 50
 01 # Type: Utf8
 0009 # Length
 736b69704279746573 # skipBytes
 
-# idx 84
+# idx 51
+01 # Type: Utf8
+0004 # Length
+28492949 # (I)I
+
+# idx 52
 01 # Type: Utf8
 0011 # Length
 72656164556e7369676e656453686f7274 # readUnsignedShort
 
-# idx 85
+# idx 53
 01 # Type: Utf8
 0003 # Length
 282949 # ()I
 
-# idx 86
+# idx 54
 01 # Type: Utf8
 0004 # Length
 72656164 # read
 
-# idx 87
+# idx 55
 01 # Type: Utf8
 0007 # Length
 72656164496e74 # readInt
 
-# idx 88
+# idx 56
 01 # Type: Utf8
 0007 # Length
 285b4249492949 # ([BII)I
 
-# idx 89
+# idx 57
+01 # Type: Utf8
+0010 # Length
+6a6176612f6c616e672f53797374656d # java/lang/System
+
+# idx 58
 01 # Type: Utf8
 0003 # Length
 6f7574 # out
 
-# idx 90
+# idx 59
 01 # Type: Utf8
 0015 # Length
 4c6a6176612f696f2f5072696e7453747265616d3b # Ljava/io/PrintStream;
 
-# idx 91
+# idx 60
 01 # Type: Utf8
 0013 # Length
 6a6176612f696f2f5072696e7453747265616d # java/io/PrintStream
 
-# idx 92
+# idx 61
 01 # Type: Utf8
 0005 # Length
 7772697465 # write
 
-# idx 93
+# idx 62
 01 # Type: Utf8
 0007 # Length
 285b4249492956 # ([BII)V
 
-# idx 94
+# idx 63
 01 # Type: Utf8
 0005 # Length
 636c6f7365 # close
 
-# idx 95
+# idx 64
 01 # Type: Utf8
 0001 # Length
 61 # a
@@ -470,8 +319,8 @@ ${FILE_NAME_HEX}
 # End constant pool:
 
 0001 # Access flags (public)
-0017 # This class constant pool index
-0018 # Super class constant pool index
+000e # This class constant pool index
+000f # Super class constant pool index
 00000000 # Class has no interfaces or fields
 
 # Start methods:
@@ -479,13 +328,13 @@ ${FILE_NAME_HEX}
 
 # Start method:
 0009 # Access flags
-001c # Name index (main)
-001d # Descriptor index (([Ljava/lang/String;)V)
+0013 # Name index (main)
+0014 # Descriptor index (([Ljava/lang/String;)V)
 0001 # Attribute count
 
 # Begin attribute:
-001b # Attribute name index (Code)
-00000169000600090000011f1202b800034c2b1020b600043d1c9e000a2b031cb600054cbb000659bb000759b700082b102e102fb60009b6000a120bb6000ab6000cb8000db7000e4e2d1008b6000f572db600100464360403360515051504a200532db600113606150604a0000f2d2db60010b6000f57a70035150610079f000a15061008a0000c2d05b6000f57a7001e150610099f00111506100a9f000a1506100ca000092d07b6000f57840501a7ffac2d100ab6000f572db60010360503360615061505a200342d1006b6000f572db60010360703360815081507a200172db60010572d2db60012b6000f57840801a7ffe8840601a7ffcb2d1008b6000f57110400bc083a062d190603110400b600135936079b0011b200141906031507b60015a7ffe52db60016b100000001001e00000038000efd001807001f01fe00360700200101fc001e010d0814fa0005fa0005fd000f0101fd00160101f9001afa0005fc000d070021fc001d01
+0012 # Attribute name index (Code)
+0000012c00040007000000e9bb0002591203b80004b700054c2b1008b60006572bb6000704643d033e1d1ca200532bb600083604150404a0000f2b2bb60007b6000657a70035150410079f000a15041008a0000c2b05b6000657a7001e150410099f00111504100a9f000a1504100ca000092b07b6000657840301a7ffae2b100ab60006572bb600073e03360415041da200342b1006b60006572bb60007360503360615061505a200172bb60007572b2bb60009b6000657840601a7ffe8840401a7ffcc2b1008b6000657110400bc083a042b190403110400b6000a5936059b0011b2000b1904031505b6000ca7ffe52bb6000db100000001001500000031000dfe001d0700160101fc001c010d0814fa0005fa0005fd000e0101fd00150101f9001afa0005fc000d070017fc001d01
 # End attribute
 
 # End method
@@ -493,7 +342,7 @@ ${FILE_NAME_HEX}
 0001     # attribute count of class
 
          # START arbitrary data
-005f     # "a" utf8 index in constant pool (but it honestly does not matter)
+0040     # "a" utf8 index in constant pool (but it honestly does not matter)
 ${FILE_LENGTH_HEX} # size of arbitrary data
 ${FILE_HEX}
          # END arbitrary data
