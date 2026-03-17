@@ -1,0 +1,63 @@
+cafebabe # magic
+0000     # minor version
+002e     # major version, java 2. Any lower and it breaks, for some reason, on some versions of Java
+0008     # constant pool size + 1
+
+07       # this is a class constant pool entry
+0002     # name of the class in constant pool index 2
+
+01       # this is a utf8 constant pool entry
+0001     # the length is 1 byte
+6a       # the letter j
+
+07       # this is a class constant pool entry
+0004     # name of the class in constant pool index 4
+
+01       # this is a utf8 constant pool entry
+0010     # the length is 16 bytes
+         # java/lang/Object:
+6a6176612f6c616e672f4f626a656374
+
+01       # this is a utf8 constant pool entry
+0004     # the length is 4 bytes
+6d61696e # "main"
+
+01       # this is a utf8 constant pool entry
+0016     # the length is 22 bytes
+         # ([Ljava/lang/String;)V:
+285b4c6a6176612f6c616e672f537472696e673b2956
+
+01       # this is a utf8 constant pool entry
+0004     # the length is 4 bytes
+436f6465 # Code
+
+0001     # access flags, public
+0001     # index in constant pool of this class' class info
+0003     # index in constant pool of this class' super class info
+0000     # interface count, this class does not implement interfaces
+0000     # field count, this class does not have fields
+0001     # method count, this class has just main
+
+         # START main method
+
+0009     # public static
+0005     # main
+0006     # void (String[] args)
+0001     # just a Code Attribute
+
+         # START Code attribute
+
+0007     # "Code" utf8 index in constant pool
+0000000d # size of the rest of the attribute, 13 bytes
+0000     # we use no stack
+0001     # we use one local, String[] args
+00000001 # size of code segment (just "return")
+b1       # return
+0000     # we do not handle exceptions
+0000     # we have no nested attributes
+
+         # END Code attribute
+
+         # END main method
+
+0000     # attribute count, this class does not have attributes

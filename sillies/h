@@ -1,0 +1,19 @@
+cafebabe # magic
+0000     # minor version
+0034     # major version
+0003     # constant pool size + 1
+
+07       # this is a class constant pool entry
+0002     # name of the class in constant pool index 2
+
+01       # this is a utf8 constant pool entry
+0001     # the length is 1 byte
+68       # the letter h
+
+0201     # access flags, public interface
+0001     # index in constant pool of this class' class info
+0000     # null, no super class because interface
+0000     # interface count, this class does not implement interfaces
+0000     # field count, this class does not have fields
+0000     # method count, this class does not have methods
+0000     # attribute count, this class does not have attributes
